@@ -1,0 +1,23 @@
+{
+  "name": "expresspractice",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aditi-Anil-Nehe/ExpressPractice.git"
+  },
+  "author": "Aditi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Aditi-Anil-Nehe/ExpressPractice/issues"
+  },
+  "homepage": "https://github.com/Aditi-Anil-Nehe/ExpressPractice#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
